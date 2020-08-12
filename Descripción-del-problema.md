@@ -1,2 +1,2 @@
 Got es un manejador de versiones que regista los cambios y permite la colaboración entre personas, la aplicación funciona mediante comandos y almacena la información en una base de datos. 
-Funciona mendiante un cliente servidor.
+Funciona mendiante un cliente servidor donde en el servidor se realiza toda la lógica para la compresión, comparación y almacenamiento de la información, mientras que el cliente es una interfaz de usuario a través de un REST API donde el usuario ingresa los comandos.
