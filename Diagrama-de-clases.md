@@ -1,1 +1,1 @@
-![](https://github.com/SergioRiosC/GOT/blob/Server/Diagrama%20de%20clases.png)
+![](https://github.com/SergioRiosC/GOT/blob/master/Diagrama%20de%20clases1.2.png)
