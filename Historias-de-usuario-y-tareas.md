@@ -1,6 +1,5 @@
 ### 1. Yo como desarrollador quiero establecer una conexión cliente servidor para manejar varias solicitudes.
  * Investigar en que lenguaje hacer el servidor
- * Crear la conexión por medio de sockets
  * Verificar que se conecte con el cliente
 ### 2. Yo como usuario quiero ver una interfaz sencilla que me permita entender la aplicación.
  * Crear una interfaz por medio de un REST API
