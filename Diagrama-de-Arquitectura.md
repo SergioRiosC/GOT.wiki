@@ -1,1 +1,1 @@
-![](https://github.com/SergioRiosC/GOT/blob/master/Diagrama_Arquitectura_3-01.png)
+![](https://github.com/SergioRiosC/GOT/blob/master/Diagrama3-01.png)
